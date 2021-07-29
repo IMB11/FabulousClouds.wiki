@@ -1,3 +1,7 @@
+### Table of Contents
+1. [How do I add cloud layers?](#how-do-i-add-cloud-layers)
+2. [Can I change cloud height? If so, how?](#can-i-change-cloud-height-if-so-how)
+
 ## How do I add cloud layers?
 Cloud layers are added by editing the `.minecraft/config/fabulous-clouds` config file. Here is the default config file that Fabulous Clouds will generate upon your first loading of the mod, or if you've deleted the config file:
 
