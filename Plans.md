@@ -1,0 +1,3 @@
+* Fix rain cloud color transitions.
+* Fluff.png? Maybe procedurally generated like the old lava and water textures.
+* Dynamic procedural cloud texture - not based on clouds.png anymore. Not until I learn noise better.
