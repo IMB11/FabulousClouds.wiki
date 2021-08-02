@@ -46,6 +46,8 @@ The config states that clouds should change color based on the color of the fog 
 In-game that config looks like this:
 ![](https://cdn.discordapp.com/attachments/750122839738286177/870361436944207932/2021-07-29_11.45.09.png)
 
+Do consider that high scales can cause the clouds to not render properly.
+
 ## Can I change cloud height? If so, how?
 Because of configurable cloud layers, Fabulous Clouds technically has configurable cloud height. You do it by disabling the vanilla cloud layer and replacing it with a cloud layer in the height you want it to be. Here is an example of what that would look like:
 
