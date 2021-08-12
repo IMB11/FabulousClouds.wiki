@@ -8,6 +8,7 @@ Cloud layers are added by editing the `.minecraft/config/fabulous-clouds` config
 ```
 {
     "vibrant_clouds": true,
+    "vibrance_intensity": 1.0,
     "enable_default_cloud_layer": true,
     "cloud_layers": [
         {
@@ -15,18 +16,21 @@ Cloud layers are added by editing the `.minecraft/config/fabulous-clouds` config
             "scale": 1.25,
             "speed": -1.0
         }
-    ]
+    ],
+    "noise_clouds": true,
+    "debug_noise_clouds": false
 }
 ```
 
 Screenshot of the default config in-game:
 ![](https://cdn.discordapp.com/attachments/750122839738286177/870362859350147202/2021-07-29_11.51.07.png)
 
-The config states that clouds should change color based on the color of the fog (`vibrant_clouds`), and that the vanilla cloud layer should be rendered (`enable_default_cloud_layer`). It also adds a new cloud layer to be rendered (`cloud_layers`). The cloud layer is configured to be 64 blocks above the vanilla cloud layer (`offset`), be 25% bigger than normal clouds (`scale`), and move in the opposite direction to the normal cloud layer (`speed`). Here is another example: lets say you want to add a cloud layer 32 blocks above the normal cloud layer that moves in the same direction as the normal cloud layer, but twice as fast. First you would add a cloud layer with offset set to `32.0`. Then you would set the speed to `2.0`. The config file for that would look like so:
+The config states that clouds should change color based on the color of the fog (`vibrant_clouds`), should tint by the default amount (`vibrance_intensity`), and that the vanilla cloud layer should be rendered (`enable_default_cloud_layer`). (`noise_clouds`) enables the procedural cloud cover and (`debug_noise_clouds`) draws clouds.png on the debug screen. It also adds a new cloud layer to be rendered (`cloud_layers`). The cloud layer is configured to be 64 blocks above the vanilla cloud layer (`offset`), be 25% bigger than normal clouds (`scale`), and move in the opposite direction to the normal cloud layer (`speed`). Here is another example: lets say you want to add a cloud layer 32 blocks above the normal cloud layer that moves in the same direction as the normal cloud layer, but twice as fast. First you would add a cloud layer with offset set to `32.0`. Then you would set the speed to `2.0`. The config file for that would look like so:
 
 ```
 {
     "vibrant_clouds": true,
+    "vibrance_intensity": 1.0,
     "enable_default_cloud_layer": true,
     "cloud_layers": [
         {
@@ -39,7 +43,9 @@ The config states that clouds should change color based on the color of the fog 
             "scale": 1.0, // Scale does not matter for this example.
             "speed": 2.0
         }
-    ]
+    ],
+    "noise_clouds": true,
+    "debug_noise_clouds": false
 }
 ```
 
@@ -54,6 +60,7 @@ Because of configurable cloud layers, Fabulous Clouds technically has configurab
 ```
 {
     "vibrant_clouds": true,
+    "vibrance_intensity": 1.0,
     "enable_default_cloud_layer": false, // This will disable the default cloud layer, allowing you to replace it with your own cloud layer.
     "cloud_layers": [
         {
@@ -61,7 +68,9 @@ Because of configurable cloud layers, Fabulous Clouds technically has configurab
             "scale": 1.0, // Default cloud size.
             "speed": 1.0 // Default cloud speed and direction.
         }
-    ]
+    ],
+    "noise_clouds": true,
+    "debug_noise_clouds": false
 }
 ```
 
