@@ -1,6 +1,3 @@
-0.2.0:
-* Dynamic procedural cloud texture - not based on clouds.png anymore.
-
 Later:
 * ModMenu and Cloth config support. Figure out how to do the cloud layers.
 * Fluff.png? Maybe procedurally generated like the old lava and water textures.
